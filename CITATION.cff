@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying article."
+title: "Heart Failure Analytic Twin: A Multi-Component Clinical Decision Support System for Intensive Care"
+authors:
+  - family-names: "Chauhan"
+    given-names: "Ritu"
+  - family-names: "Bhadkariya"
+    given-names: "Anshika"
+  - family-names: "Zuhairi"
+    given-names: "Megat F"
+version: "2.0.0"
+license: MIT
+repository-code: "https://github.com/anxi-ka/heart-failure-analytic-twin"

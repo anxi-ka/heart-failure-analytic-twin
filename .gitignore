@@ -1,0 +1,21 @@
+# Everything derived from MIMIC-IV stays private
+data/*
+!data/README.md
+models/*
+!models/README.md
+models_v2/
+experiments/*
+!experiments/README.md
+SAFE_TO_SHARE*/
+*.csv
+*.csv.gz
+*.npz
+*.npy
+*.pt
+*.pkl
+*.ubj
+*.index
+*.pdf
+.env
+__pycache__/
+*.pyc
